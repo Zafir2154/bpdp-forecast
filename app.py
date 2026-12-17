@@ -15,6 +15,9 @@ from dotenv import load_dotenv
 from flask import Flask, jsonify, render_template, request
 
 from src import features as F
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 load_dotenv()
 BASE_DIR = Path(__file__).resolve().parent
